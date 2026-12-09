@@ -1,0 +1,8 @@
+// fit within the existing brand area
+.brand-logo {
+  width: 39px;
+  height: 39px;
+  object-fit: contain;
+  display: block;
+  flex: 0 0 39px;
+}
