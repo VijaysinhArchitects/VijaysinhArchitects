@@ -1,3 +1,8 @@
+const logoStylesheet = document.createElement("link");
+logoStylesheet.rel = "stylesheet";
+logoStylesheet.href = "logo.css";
+document.head.append(logoStylesheet);
+
 const STUDIO_EMAIL = "rajghatage8181@gmail.com";
 const STUDIO_PHONE = "+91 93709 07434";
 

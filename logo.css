@@ -1,8 +1,42 @@
-// fit within the existing brand area
+/* Keep the logo and wordmark aligned in both the header and footer. */
+.brand,
+.brand-footer {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1.2;
+  vertical-align: middle;
+}
+
 .brand-logo {
-  width: 39px;
-  height: 39px;
-  object-fit: contain;
   display: block;
-  flex: 0 0 39px;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.brand-name {
+  display: block;
+  line-height: 1.25;
+}
+
+.brand-name small {
+  display: block;
+  margin-top: 3px;
+  line-height: 1.2;
+}
+
+@media (max-width: 440px) {
+  .brand,
+  .brand-footer {
+    gap: 9px;
+  }
+
+  .brand-logo {
+    flex-basis: 38px;
+    width: 38px;
+    height: 38px;
+  }
 }
